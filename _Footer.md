@@ -1,3 +1,3 @@
 ---
 
-© 2026 • Proyek CubeSat • Dokumentasi
+© 2026 • Proyek [CubeSat](https://id.wikipedia.org/wiki/CubeSat) • Dokumentasi
