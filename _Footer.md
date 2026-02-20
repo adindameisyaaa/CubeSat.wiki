@@ -1,3 +1,3 @@
 ---
 
-© 2026 • Proyek [Flatsat](https://id.wikipedia.org/wiki/Flatsat) • Dokumentasi
+© 2026 • Proyek [Flatsat](https://id.wikipedia.org/wiki/CubeSat) • Dokumentasi
