@@ -186,20 +186,14 @@ Setelah pengujian:
 FlatSat dinyatakan berhasil jika:
 
 ✔ LED power & telemetry bekerja stabil
+
 ✔ Sistem dapat berjalan dari baterai tanpa USB
+
 ✔ Solar panel menunjukkan output saat terpapar cahaya
+
 ✔ Ground Station menerima dan mendecode telemetry
+
 ✔ Tidak ada error fatal atau crash firmware
 
 ---
-
-## 9.9 Siap Untuk Tahap Selanjutnya
-
-Setelah FlatSat Testing selesai:
-
-➡ *FlatSat* siap untuk dirakit menjadi bentuk stack fisik (jika ada)
-➡ Siap untuk demonstrasi ke client
-➡ Siap dibuat documentation final report
-➡ Siap dijadikan basis untuk testing lanjutan atau deployment educational kit
-
 [1]: https://github.com/alanbjohnston/CubeSatSim/wiki/Flat-Sat-Testing "Flat Sat Testing · alanbjohnston/CubeSatSim Wiki · GitHub"
