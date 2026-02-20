@@ -4,7 +4,7 @@ Bagian ini menjelaskan langkah pengujian menyeluruh setelah semua board selesai 
 
 ---
 
-## 9.1 Tujuan Pengujian FlatSat
+## Tujuan Pengujian FlatSat
 
 Pengujian ini bertujuan untuk:
 
@@ -18,7 +18,7 @@ Pengujian ini bertujuan untuk:
 
 ---
 
-## 9.2 Perlengkapan yang Dibutuhkan
+## Perlengkapan yang Dibutuhkan
 
 Sebelum memulai pengujian, pastikan sudah menyiapkan:
 
@@ -42,7 +42,7 @@ Sebelum memulai pengujian, pastikan sudah menyiapkan:
 
 ---
 
-## 9.3 Uji Battery & Main Boards
+## Uji Battery & Main Boards
 
 Sebelum semuanya dipasang bersama:
 
@@ -72,7 +72,7 @@ Sebelum semuanya dipasang bersama:
 
 ---
 
-## 9.4 Uji Interaksi Main + Solar + Battery Boards
+## Uji Interaksi Main + Solar + Battery Boards
 
 Setelah Board Main dan Battery lulus uji:
 
@@ -103,7 +103,7 @@ Setelah Board Main dan Battery lulus uji:
 
 ---
 
-## 9.5 Hasil yang Diharapkan
+## Hasil yang Diharapkan
 
 ### 🔹 LED Indikator
 
@@ -136,7 +136,7 @@ Pastikan:
 
 ---
 
-## 9.6 Shutdown dan Reset
+## Shutdown dan Reset
 
 Setelah pengujian:
 
@@ -154,7 +154,7 @@ Setelah pengujian:
 
 ---
 
-## 9.7 Troubleshooting Selama FlatSat Testing
+## Troubleshooting Selama FlatSat Testing
 
 | Masalah                                | Solusi                                   |
 | -------------------------------------- | ---------------------------------------- |
@@ -166,7 +166,7 @@ Setelah pengujian:
 
 ---
 
-## 9.8 Kriteria Lulus Pengujian FlatSat
+## Kriteria Lulus Pengujian FlatSat
 
 FlatSat dinyatakan berhasil jika:
 
