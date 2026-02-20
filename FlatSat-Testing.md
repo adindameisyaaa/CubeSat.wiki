@@ -23,12 +23,19 @@ Pengujian ini bertujuan untuk:
 Sebelum memulai pengujian, pastikan sudah menyiapkan:
 
 ✔ FlatSat stack (Main + Solar + Battery)
+
 ✔ Raspberry Pi atau mikrokontroler *on-board*
+
 ✔ Kamera (opsional, jika mencakup modul kamera)
+
 ✔ RBF (Remove Before Flight) pin
+
 ✔ Kabel USB (untuk monitor)
+
 ✔ Charger USB-C atau power supply
+
 ✔ Solar panel + lampu atau cahaya intens
+
 ✔ Ground Station software (FoxTelem / SSTV)
 
 [Masukkan Gambar Perlengkapan FlatSat Testing]
